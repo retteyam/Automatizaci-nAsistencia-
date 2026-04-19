@@ -1,2 +1,2 @@
-# Automatizaci-nAsistencia-
+# AutomatizacionAsistencia-
 Repositorio para la automatización del proceso de asistencia en una escuela secundaria 
